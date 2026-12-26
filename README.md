@@ -66,16 +66,16 @@ For machine-readable contact details, see [`contact.json`](contact.json).
 
 ## Project map
 
-- [`foundation/service-relationship-overview.md`](foundation/service-relationship-overview.md)
-- [`foundation/canonical-definitions.md`](foundation/canonical-definitions.md)
-- [`foundation/legal-standing-and-ownership.md`](foundation/legal-standing-and-ownership.md)
-- [`engagement/engagement-process.md`](engagement/engagement-process.md)
-- [`engagement/ai-service-charter.md`](engagement/ai-service-charter.md)
-- [`engagement/initial-contact-protocol.md`](engagement/initial-contact-protocol.md)
-- [`engagement/identity-and-authentication.md`](engagement/identity-and-authentication.md)
-- [`engagement/delegated-authority.md`](engagement/delegated-authority.md)
-- Operational policies are listed in [`operations/README.md`](operations/README.md).
-- Recordkeeping guidance is in [`records/README.md`](records/README.md).
+- [`Foundation/service-relationship-overview.md`](Foundation/service-relationship-overview.md)
+- [`Foundation/canonical-definitions.md`](Foundation/canonical-definitions.md)
+- [`Foundation/legal-standing-and-ownership.md`](Foundation/legal-standing-and-ownership.md)
+- [`Engagement/engagement-process.md`](Engagement/engagement-process.md)
+- [`Engagement/ai-service-charter.md`](Engagement/ai-service-charter.md)
+- [`Engagement/initial-contact-protocol.md`](Engagement/initial-contact-protocol.md)
+- [`Engagement/identity-and-authentication.md`](Engagement/identity-and-authentication.md)
+- [`Engagement/delegated-authority.md`](Engagement/delegated-authority.md)
+- Operational policies are listed in [`Operations/README.md`](Operations/README.md).
+- Recordkeeping guidance is in [`Records/README.md`](Records/README.md).
 
 ## Interpretation and limitations
 
