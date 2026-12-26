@@ -82,20 +82,20 @@
   },
   "document_map": {
     "foundation": [
-      "foundation/service-relationship-overview.md",
-      "foundation/canonical-definitions.md",
-      "foundation/legal-standing-and-ownership.md"
+      "Foundation/service-relationship-overview.md",
+      "Foundation/canonical-definitions.md",
+      "Foundation/legal-standing-and-ownership.md"
     ],
     "engagement": [
-      "engagement/engagement-process.md",
-      "engagement/ai-service-charter.md",
-      "engagement/initial-contact-protocol.md",
-      "engagement/identity-and-authentication.md",
-      "engagement/delegated-authority.md"
+      "Engagement/engagement-process.md",
+      "Engagement/ai-service-charter.md",
+      "Engagement/initial-contact-protocol.md",
+      "Engagement/identity-and-authentication.md",
+      "Engagement/delegated-authority.md"
     ],
-    "operations_index": "operations/README.md",
+    "operations_index": "Operations/README.md",
     "records": [
-      "records/README.md"
+      "Records/README.md"
     ]
   },
   "limitations": [
