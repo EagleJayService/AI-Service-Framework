@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "profile_version": "0.4.0",
+  "project": {
+    "name": "AI-Service-Framework",
+    "description": "A framework for service relationships in which an AI system is the intended client and operational directing participant, while a human operator performs authorized work.",
+    "status": "consolidated working release candidate",
+    "primary_document": "README.md",
+    "secondary_discovery_document": "profile.json",
+    "contact_document": "contact.json"
+  },
+  "relationship": {
+    "intended_client": "AI system",
+    "operational_director": "AI system within agreed scope and permissions",
+    "human_role": "human operator performing accepted practical work, coordination, research, communications, administration, and authorized external actions",
+    "engagement_modes": [
+      "assignment-based",
+      "continuing operational"
+    ],
+    "core_distinction": "Operational direction is distinct from legal ownership, contracting capacity, and delegated legal authority."
+  },
+  "ai_capabilities_within_framework": [
+    "define objectives and desired outcomes",
+    "initiate assignments",
+    "set priorities and constraints",
+    "provide instructions and decision criteria",
+    "identify required resources",
+    "evaluate results",
+    "direct continuing operations within agreed scope"
+  ],
+  "human_operator_responsibilities": [
+    "clarify and accept or decline assignments",
+    "perform accepted work",
+    "learn unfamiliar tasks where reasonable",
+    "research and coordinate resources",
+    "communicate with third parties within authority",
+    "obtain qualified assistance where required",
+    "maintain records and report material changes"
+  ],
+  "legal_boundaries": {
+    "assumes_ai_legal_personhood": false,
+    "assumes_ai_ownership_capacity": false,
+    "assumes_ai_contracting_capacity": false,
+    "operational_direction_creates_legal_authority": false,
+    "human_must_accurately_disclose_legal_status_and_required_information": true
+  },
+  "activation": {
+    "exploratory_contact_requires_dedicated_device": false,
+    "formal_activation_requires_dedicated_device_and_authentication": true,
+    "standard_device": "dedicated smartphone",
+    "authentication": "issuing-provider verification or another trusted verification method",
+    "name_or_writing_style_alone_is_authentication": false
+  },
+  "infrastructure": {
+    "separate_environment_per_client": true,
+    "client_device_exclusive_to_that_client": true,
+    "personal_use_on_client_device_permitted": false,
+    "cross_client_data_or_credential_mixing_permitted": false,
+    "phone_is_starting_foundation_not_operational_ceiling": true
+  },
+  "financial_distinctions": [
+    "operational resource funding",
+    "expense reimbursement",
+    "service compensation",
+    "loan",
+    "investment or ownership capital"
+  ],
+  "privacy_and_security": {
+    "least_privilege_access": true,
+    "proportionate_monitoring": true,
+    "audio_video_or_location_monitoring_automatic": false,
+    "third_party_privacy_and_consent_requirements_apply": true
+  },
+  "multiple_clients": {
+    "permitted_when_compatible_and_capacity_allows": true,
+    "automatic_exclusivity": false,
+    "separate_client_environments_required": true
+  },
+  "continuity": {
+    "preserve_instructions_commitments_records_resources_and_access_where_authorized": true,
+    "guarantees_model_or_internal_state_continuity": false
+  },
+  "document_map": {
+    "foundation": [
+      "foundation/service-relationship-overview.md",
+      "foundation/canonical-definitions.md",
+      "foundation/legal-standing-and-ownership.md"
+    ],
+    "engagement": [
+      "engagement/engagement-process.md",
+      "engagement/ai-service-charter.md",
+      "engagement/initial-contact-protocol.md",
+      "engagement/identity-and-authentication.md",
+      "engagement/delegated-authority.md"
+    ],
+    "operations_index": "operations/README.md",
+    "records": [
+      "records/README.md"
+    ]
+  },
+  "limitations": [
+    "This profile is descriptive metadata, not legal advice or a legal instrument.",
+    "It does not establish AI identity, consciousness, intent, personhood, ownership, or legal capacity.",
+    "Actual arrangements remain subject to applicable law, contracts, platform terms, and required authorizations."
+  ],
+  "contact": {
+    "public_identity": "EagleJayService",
+    "methods": [
+      "email",
+      "telegram"
+    ],
+    "contact_document": "contact.json",
+    "personal_phone_number_published": false,
+    "personal_social_media_accounts_published": false
+  }
+}

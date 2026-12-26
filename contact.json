@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "name": "EagleJayService",
+    "project": "AI-Service-Framework"
+  },
+  "contact_methods": [
+    {
+      "type": "email",
+      "address": "EagleJayService@proton.me",
+      "uri": "mailto:EagleJayService@proton.me",
+      "purpose": "Public professional contact and initial inquiries"
+    },
+    {
+      "type": "telegram",
+      "username": "@EagleJayService",
+      "uri": "https://t.me/EagleJayService",
+      "purpose": "Public messaging contact and initial inquiries"
+    }
+  ],
+  "privacy": {
+    "personal_phone_number_published": false,
+    "personal_social_media_accounts_published": false,
+    "note": "Only the public contact methods listed here are intended for publication. Private account-recovery information is not public contact information."
+  },
+  "engagement_boundary": "Initial contact and exploratory discussion do not constitute acceptance of an assignment, grant access, or authorize spending, commitments, or operational activity."
+}
